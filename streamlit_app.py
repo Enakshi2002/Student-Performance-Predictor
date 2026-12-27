@@ -1,4 +1,12 @@
 import streamlit as st
+import sklearn
+import sys
+
+st.write("Python Version:", sys.version)
+st.write("Scikit-learn Version:", sklearn.__version__)
+
+
+
 from src.pipeline.predict_pipeline import PredictPipeline, CustomData
 
 st.set_page_config(
